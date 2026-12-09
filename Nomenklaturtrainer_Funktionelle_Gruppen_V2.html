@@ -1,0 +1,693 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nomenklaturtrainer – Alkohole, Aldehyde, Ketone und Carbonsäuren</title><style>
+
+:root{--bg:#f4f7fb;--paper:#fff;--ink:#17243a;--sub:#617089;--line:#dfe7f0;--teal:#087e89;--teal-soft:#e6f6f6;--orange:#d97706;--purple:#7854c8;--pink:#ca477d;--good:#14805e;--bad:#bf4545;--blue:#3058bf;--shadow:0 12px 32px rgba(25,50,92,.07)}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:radial-gradient(ellipse 70% 40% at 85% 0,#e8f7f9,transparent),var(--bg);color:var(--ink);font-family:Inter,'Segoe UI',Arial,sans-serif;line-height:1.45}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.47}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #6ab9c5;outline-offset:2px}.wrap{max-width:1240px;margin:auto;padding:24px 22px 36px}.top{display:flex;gap:16px;justify-content:space-between;align-items:center;margin-bottom:19px;flex-wrap:wrap}.eyebrow{font-size:11px;font-weight:850;color:var(--teal);letter-spacing:2px;text-transform:uppercase}.brand h1{font-size:clamp(22px,3vw,32px);letter-spacing:-.9px;margin:0;font-weight:850}.brand h1 span{color:var(--teal)}.brand p{margin:3px 0 0;color:var(--sub);font-size:13px}.topright{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.pill{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px;font-size:13px;gap:3px}.pill button{border:0;background:none;border-radius:99px;padding:8px 14px;color:#51627c;font-weight:750}.pill button[aria-pressed=true]{background:var(--teal);color:white}.smallbtn{border:1px solid var(--line);background:white;color:#2b415e;padding:11px 14px;border-radius:11px;font-weight:750}.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px}.content{min-width:0}.panel{background:var(--paper);border:1px solid #e5ebf3;border-radius:19px;box-shadow:var(--shadow)}.molecule-panel{padding:23px 23px 16px}.sectionhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.stepmark{display:inline-block;background:#edf2fc;color:#4d659a;border-radius:7px;font-size:11px;font-weight:850;padding:5px 9px;letter-spacing:.5px}.sectionhead h2{margin:8px 0 0;font-size:20px;letter-spacing:-.4px}.sectionhead p{margin:3px 0 0;color:var(--sub);font-size:13px}.molecule-svg{width:100%;height:clamp(235px,29vw,315px);display:block;overflow:visible;touch-action:manipulation}.molwrap{display:flex;align-items:center;justify-content:center;margin:0 0 2px;min-width:0}.bond{stroke:#283246;stroke-width:4.5;stroke-linecap:round}.bond.main{stroke:var(--teal);stroke-width:7}.bond.chosen{stroke:#17b5c0;stroke-width:8.5}.bond.sub0{stroke:var(--orange);stroke-width:6.5}.bond.sub1{stroke:var(--purple);stroke-width:6.5}.bond.sub2{stroke:var(--pink);stroke-width:6.5}.bond.dim{stroke:#b5c1d2;stroke-width:3}.carbon-hover{cursor:pointer;fill:transparent}.carbon-hover:hover,.carbon-hover:focus{fill:rgba(37,153,170,.12);stroke:rgba(37,153,170,.45);stroke-width:2}.carb-on{fill:white;stroke:#2995a4;stroke-width:2}.carb-selected{fill:#0ba7b1;stroke:#fff;stroke-width:2}.cnumber{font-size:15px;font-weight:800;fill:#1a66a7;paint-order:stroke;stroke:white;stroke-width:5;stroke-linejoin:round}.endlabel{font-size:12px;font-weight:900;fill:white}.empty-state{color:var(--sub)}.legend{min-height:26px;display:flex;flex-wrap:wrap;gap:13px;font-size:12px;color:var(--sub);border-top:1px dashed var(--line);padding:12px 0 0}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.answerpanel{padding:21px 23px 20px;margin-top:17px}.answerpanel label{font-weight:800;display:block;margin-bottom:9px;font-size:15px}.answerrow{display:flex;gap:9px}.answerrow input{flex:1;min-width:0;border:1.5px solid #d8e3ee;padding:13px 15px;border-radius:11px;font-size:18px;letter-spacing:.15px}.primary{background:var(--teal);color:white;border:1px solid var(--teal);border-radius:11px;padding:12px 18px;font-weight:800}.primary:hover:not(:disabled){background:#066b75}.secondary{background:white;color:var(--teal);border:1.5px solid #9ad4d7;border-radius:11px;padding:11px 15px;font-weight:800}.secondary:hover:not(:disabled){background:var(--teal-soft)}.subtext{font-size:12px;color:var(--sub);margin:8px 0 0}.feedback{display:none;border-radius:12px;margin-top:14px;padding:13px 15px;font-size:14px;border:1px solid transparent;line-height:1.55}.feedback.show{display:block}.feedback.good{background:#eaf8f1;color:#116344;border-color:#bfe8d3}.feedback.bad{background:#fff3f2;color:#953c3a;border-color:#fad0ce}.feedback.info{background:#eef5fe;color:#2a5385;border-color:#cee2fa}.feedback strong{display:block;margin-bottom:4px}.helppanel{margin-top:17px;padding:20px 23px}.helphead{display:flex;align-items:center;justify-content:space-between;gap:14px}.helphead h2{font-size:18px;margin:0 0 3px}.helphead p{font-size:13px;color:var(--sub);margin:0}.hintbody{border-top:1px solid var(--line);margin-top:17px;padding-top:16px;display:none}.hintbody.open{display:block}.hintstep{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:15px}.hintstep span{background:#edf1f7;color:#6a7991;border-radius:8px;padding:7px 11px;font-size:12px;font-weight:750}.hintstep span.now{background:var(--teal);color:white}.hintstep span.done{background:#e4f5ec;color:#26825f}.helpcontent h3{font-size:17px;margin:0 0 7px}.helpcontent p{color:#576881;margin:0 0 13px;font-size:14px}.helpsmall{color:var(--sub);font-size:12px}.counter{padding:9px 12px;border-radius:9px;background:#f3f6fa;color:#51637c;font-size:13px;font-weight:700;display:inline-block;margin:5px 0 12px}.choices{display:flex;flex-wrap:wrap;gap:9px}.choice{border:1.5px solid #d6e0ed;background:white;border-radius:10px;padding:10px 13px;font-weight:800;color:#405571}.choice:hover{border-color:#76b6c0;background:#f0fafa}.choice.active{background:var(--teal-soft);border-color:var(--teal);color:var(--teal)}.helprow{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:13px}.branch-edit{display:flex;gap:10px;flex-wrap:wrap;align-items:end;border-radius:12px;background:#f4f7fb;padding:13px;margin:8px 0}.branch-edit label{font-size:12px;font-weight:750;color:#546683;display:block;margin:0 0 5px}.branch-edit select,.builder select{border:1px solid #cfdce9;border-radius:9px;background:white;padding:9px 12px;font-weight:700;min-width:100px}.branch-edit .selectedname{font-weight:800;color:var(--teal)}.taglist{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}.tag{display:inline-flex;background:#eef6f5;border:1px solid #cae7e5;border-radius:9px;padding:7px 10px;font-size:13px;color:#1d6872;font-weight:750}.helpnote{border-left:3px solid var(--teal);background:#f0f8f8;padding:9px 12px;color:#365d6c;font-size:13px;margin-bottom:11px}.microfeedback{margin-top:10px;font-size:13px;color:#986027;min-height:20px;font-weight:650}.builder{display:grid;gap:9px}.builder-row{display:flex;flex-wrap:wrap;gap:9px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:11px;background:#fcfdff}.builder-row .itemloc{color:#526581;min-width:85px;font-weight:850}.builder-row .itemname{font-weight:850;min-width:64px}.builder-row .move{border:1px solid #d4e1ed;background:white;border-radius:8px;padding:6px 10px;color:#465e78}.builder-row select{min-width:80px}.preview{background:#edf8f8;padding:12px 15px;border-radius:11px;color:#165e68;margin:14px 0 4px;overflow-wrap:anywhere}.preview strong{font-size:18px;letter-spacing:.2px}.aside{min-width:0}.progresspanel{padding:21px 19px;text-align:center;position:relative;overflow:hidden}.progresspanel h2{text-align:left;margin:0;font-size:17px}.progresspanel .progress-sub{text-align:left;color:var(--sub);font-size:12px;margin:4px 0 2px}.tubecontainer{position:relative;height:290px;display:flex;justify-content:center;align-items:center}.tube{width:108px;height:218px;position:relative;border:6px solid #a2bcc6;border-top:0;border-radius:0 0 55px 55px;overflow:hidden;background:linear-gradient(100deg,#e2f2f7 0%,#fff 28%,#d3e6eb 100%);box-shadow:inset 6px 1px 8px rgba(44,78,90,.13),7px 5px 15px rgba(43,80,112,.1)}.tube.celebrate{animation:popglass .95s ease-in forwards;transform-origin:50% 65%}@keyframes popglass{0%{transform:scale(1);filter:brightness(1);opacity:1}35%{transform:scale(1.23) rotate(-3deg);filter:brightness(1.8);opacity:1}65%{transform:scale(1.35) rotate(4deg);filter:brightness(2.5);opacity:.65}100%{transform:scale(.65);filter:brightness(2);opacity:0}}.tube::before{content:"";position:absolute;width:120px;height:13px;left:-12px;top:0;z-index:4;border:5px solid #a2bcc6;border-radius:8px;background:linear-gradient(#fbffff,#c5dfe7);transform:translateY(-1px)}.tubelip{position:absolute;width:125px;height:17px;left:50%;top:33px;transform:translateX(-50%);border:5px solid #a2bcc6;border-radius:10px;background:#e5f3f7;z-index:6;box-shadow:0 2px 3px #e4eaf4}.liquid{position:absolute;bottom:0;left:0;right:0;height:0%;transition:height 1s cubic-bezier(.2,.9,.2,1);background:linear-gradient(95deg,#17b8c1,#24caa4 40%,#079594);border-radius:0 0 45px 45px;box-shadow:inset -12px 0 20px rgba(0,63,97,.18)}.liquid::before{content:"";position:absolute;top:-5px;height:10px;border-radius:50%;background:#52e1d5;left:0;right:0;opacity:.9}.shine{position:absolute;z-index:3;left:13px;top:18px;width:12px;height:160px;border-radius:30px;background:linear-gradient(180deg,rgba(255,255,255,.8),rgba(255,255,255,.08))}.bubble{position:absolute;bottom:-15px;border-radius:50%;background:rgba(255,255,255,.55);animation:rise 2.8s linear infinite;display:none}.liquid[style*="height: 0%"] .bubble{display:none}@keyframes rise{from{transform:translateY(0);opacity:0}20%{opacity:1}to{transform:translateY(-205px);opacity:0}}.tube-score{font-size:29px;font-weight:900;color:var(--teal);line-height:1}.tube-caption{font-size:12px;color:var(--sub);margin:5px 0 15px}.segbar{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}.segbar span{height:10px;border-radius:50px;background:#e3ebf1}.segbar span.full{background:linear-gradient(90deg,#2ccab6,#0b98a7)}.info-panel{padding:19px;margin-top:17px}.info-panel h3{font-size:15px;margin:0 0 8px}.info-panel p{font-size:13px;line-height:1.55;color:var(--sub);margin:0 0 8px}.info-panel details{font-size:12px;color:#586a80;margin-top:11px}.info-panel summary{font-weight:800;cursor:pointer;color:#3e6470}.info-panel a{color:var(--teal)}.leveltag{background:#f4eee2;color:#97681d;border-radius:8px;font-size:11px;letter-spacing:.2px;padding:5px 8px;font-weight:850}.complete{display:none;text-align:center;position:absolute;inset:0;background:rgba(255,255,255,.96);border-radius:19px;z-index:10;align-items:center;justify-content:center;flex-direction:column;padding:20px}.complete.show{display:flex}.complete .big{font-size:60px;line-height:1}.complete h2{font-size:24px;margin:9px 0 4px}.complete p{color:var(--sub);font-size:14px}#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99}footer{text-align:center;color:#8998ad;font-size:11px;margin-top:22px}body[data-stage="0"] #molSvg{cursor:crosshair}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}@media(max-width:880px){.layout{grid-template-columns:minmax(0,1fr)}.aside{display:grid;grid-template-columns:1fr 1fr;gap:16px}.info-panel{margin-top:0}.tubecontainer{height:185px}.tube{height:138px;width:76px;border-radius:0 0 40px 40px}.tubelip{top:19px;width:90px}.shine{height:90px}.progresspanel{padding:17px}.answerrow{flex-wrap:wrap}.molecule-svg{height:260px}}@media(max-width:570px){.wrap{padding:14px 10px 24px}.molecule-panel,.answerpanel,.helppanel{padding:17px 14px}.sectionhead h2{font-size:18px}.molecule-svg{height:235px}.answerrow .primary{width:100%}.aside{grid-template-columns:1fr}.progresspanel{display:grid;grid-template-columns:1fr 1fr;align-items:center}.progresspanel h2,.progresspanel .progress-sub{grid-column:1/-1}.tubecontainer{grid-row:3/6;height:145px}.tubelip{top:15px}.tube-score,.tube-caption,.segbar{grid-column:2}.tube-score{grid-row:3}.tube-caption{grid-row:4}.segbar{grid-row:5}.legend{font-size:11px}.helphead{align-items:flex-start}.helphead button{white-space:nowrap}}
+
+/* Kompakte Desktop-Darstellung: die ganze Arbeitsfläche bleibt im Viewport. */
+@media (min-width:881px) and (min-height:600px){
+ html,body{height:100%;overflow:hidden}
+ .wrap{height:100dvh;max-width:1500px;display:flex;flex-direction:column;padding:9px 16px 12px;overflow:hidden}
+ .top{flex:0 0 auto;margin-bottom:9px;gap:10px}
+ .brand{display:flex;align-items:center;gap:14px}.brand h1{font-size:20px;letter-spacing:-.3px}
+ .pill button{padding:7px 12px}.smallbtn{padding:9px 12px}
+ .layout{flex:1;min-height:0;grid-template-columns:minmax(0,1fr) 222px;gap:12px}
+ .content{min-height:0;display:flex;flex-direction:column;gap:9px}
+ .panel{border-radius:14px}
+ .molecule-panel{flex:1 1 auto;min-height:175px;padding:11px 16px 7px;display:flex;flex-direction:column;overflow:hidden}
+ .sectionhead{flex:none;align-items:center}.sectionhead h2{font-size:17px;margin:3px 0 0}.sectionhead p{font-size:11px;margin:0}
+ .stepmark{font-size:10px;padding:2px 7px}
+ .molwrap{flex:1;min-height:0;height:0;margin:0}.molecule-svg{width:100%;height:100%;min-height:0;overflow:visible}
+ .legend{min-height:19px;padding:5px 0 0;gap:9px;font-size:11px;flex:none}
+ .answerpanel{padding:10px 16px;flex:0 0 auto;margin:0}
+ .answerpanel label{margin:0 0 5px;font-size:13px}
+ .answerrow input{padding:7px 11px;font-size:16px}
+ .primary,.secondary{padding:8px 12px;border-radius:9px;font-size:13px}
+ .feedback{font-size:12px;line-height:1.3;padding:6px 11px;margin-top:7px}.feedback strong{margin-bottom:1px}
+ .helppanel{padding:10px 16px;flex:0 0 auto;min-height:0;margin:0;overflow:hidden}
+ .helphead h2{font-size:15px}.hintbody{margin-top:7px;padding-top:8px}
+ .hintstep{margin-bottom:8px;gap:4px}.hintstep span{padding:4px 7px;font-size:11px}
+ .helpcontent h3{font-size:14px;margin:0 0 4px}.helpcontent p{font-size:12px;margin:0 0 7px}
+ .counter{padding:5px 9px;font-size:12px;margin:3px 0 6px}
+ .choices{gap:6px}.choice{padding:6px 9px;font-size:12px}.helprow{margin-top:6px}
+ .branch-edit{padding:8px;margin:4px 0;gap:7px}.branch-edit select,.builder select{padding:5px 9px;font-size:12px;min-width:80px}
+ .builder{gap:5px}.builder-row{padding:5px 9px;gap:5px}.builder-row .move{padding:3px 8px}
+ .tag{font-size:11px;padding:4px 7px}.taglist{margin-top:5px}
+ .preview{padding:7px 10px;margin:7px 0 3px}.preview strong{font-size:15px}
+ .microfeedback{margin-top:5px;min-height:15px;font-size:12px}
+ .content:has(.hintbody.open) .molecule-panel{flex:0 1 40%;min-height:158px}
+ .content:has(.hintbody.open) .helppanel{flex:1 1 40%;display:flex;flex-direction:column;min-height:150px}
+ .hintbody.open{display:flex;flex-direction:column;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+ .aside{min-height:0}.progresspanel{padding:13px 10px}
+ .progresspanel h2{font-size:15px}
+ .tubecontainer{height:180px}.tube{width:79px;height:149px;border-width:5px;border-radius:0 0 44px 44px}
+ .tubelip{top:7px;width:94px;height:14px;border-width:4px}.shine{height:105px}
+ .tube-score{font-size:23px}.tube-caption{margin:3px 0 9px}
+ .segbar{grid-template-columns:repeat(10,1fr);gap:3px}.segbar span{height:7px}
+}
+@media(min-width:881px) and (max-height:670px){
+ .content:has(.hintbody.open) .molecule-panel{flex-basis:32%;min-height:125px}
+ .molecule-panel{min-height:125px}.tubecontainer{height:135px}.tube{height:120px;width:66px}.tubelip{top:2px;width:80px}
+}
+@media (min-width:881px) and (min-height:600px){
+ .content:has(#buildRows) .molecule-panel{flex-basis:25%;min-height:115px}
+ .content:has(#buildRows) .helppanel{flex-basis:57%}
+ .content:has(.branch-edit) .molecule-panel{flex-basis:30%;min-height:130px}
+ .content:has(.branch-edit) .helppanel{flex-basis:50%}
+}
+/* Kleine Ansichten dürfen scrollen, statt Inhalte abzuschneiden. */
+@media(max-width:880px),(max-height:599px){html,body{overflow:auto}.wrap{height:auto;min-height:100dvh}}
+@media(max-width:880px){.info-panel{display:none}.aside{display:block}.tubecontainer{height:150px}.tube{height:120px}.tubelip{top:9px}.molecule-svg{height:230px}}
+ .ring-preview-num{font-size:12px;fill:#66758c;font-weight:800;paint-order:stroke;stroke:white;stroke-width:3}
+
+/* V3: Desktop-Lernfläche mit nebeneinanderliegender Molekül- und Hilfespalte.
+   So bleiben Aufgabe, Namenseingabe, Hilfe und Reagenzglas gleichzeitig sichtbar. */
+@media (min-width:881px) and (min-height:600px) {
+ html,body{height:100%;overflow:hidden}
+ .wrap{width:100%;max-width:1650px;height:100dvh;padding:9px 13px 11px}
+ .top{margin-bottom:9px;min-height:37px}
+ .layout{
+  flex:1;min-height:0;display:grid;
+  grid-template-columns:minmax(0,1.18fr) minmax(345px,.98fr) clamp(160px,15vw,210px);
+  grid-template-rows:minmax(0,1fr) auto;
+  column-gap:10px;row-gap:9px;
+ }
+ .content{display:contents}
+ .molecule-panel{grid-column:1;grid-row:1;min-height:0!important;padding:12px 14px 8px;display:flex;flex-direction:column;overflow:hidden;flex:none!important}
+ .molecule-panel .sectionhead{flex:0 0 auto}
+ .molecule-panel .molwrap{flex:1 1 auto;min-height:0;height:0;margin:0}
+ .molecule-panel .molecule-svg{height:100%;min-height:0}
+ .answerpanel{grid-column:1;grid-row:2;min-height:0;align-self:end;padding:10px 13px;margin:0;flex:none}
+ .answerpanel .feedback{font-size:12px;line-height:1.25;padding:6px 10px;margin-top:7px}
+ .answerpanel .feedback strong{display:inline;margin:0 6px 0 0}
+ .answerpanel .helprow{margin-top:6px}
+ .helppanel{grid-column:2;grid-row:1 / span 2;min-height:0!important;margin:0;padding:12px 13px;display:flex;flex-direction:column;overflow:hidden;flex:none!important}
+ .helphead{flex:0 0 auto;gap:7px}
+ .helphead h2{font-size:14px;line-height:1.2}
+ .helphead .secondary{white-space:nowrap;padding:6px 8px;font-size:12px}
+ .hintbody.open{display:flex;flex:1 1 auto;flex-direction:column;min-height:0;margin-top:8px;padding-top:9px;overflow-y:auto}
+ .hintstep{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-bottom:8px;flex:0 0 auto}
+ .hintstep span{padding:4px 6px;font-size:11px;line-height:1.15}
+ .helpcontent h3{font-size:15px;line-height:1.25;margin:0 0 5px}
+ .helpcontent p{font-size:12px;line-height:1.3;margin:0 0 7px}
+ .helpcontent .helpsmall{margin-top:6px!important;font-size:11px}
+ .choices{gap:6px}.choice{padding:6px 9px;font-size:12px}
+ .branch-edit{padding:7px;margin:5px 0;gap:6px}
+ .branch-edit label{font-size:11px;margin-bottom:2px}
+ .branch-edit select,.builder select,.helpcontent select{font-size:12px;padding:5px 6px;min-width:72px}
+ .branch-edit .primary{padding:6px 9px}
+ .taglist{gap:5px;margin-top:5px}
+ .tag{padding:3px 6px;font-size:11px}
+ .counter{padding:4px 7px;margin:4px 0 6px}
+ .builder{gap:5px}.builder-row{padding:5px 7px;gap:5px}
+ .builder-row .itemloc{min-width:55px}
+ .builder-row .itemname{min-width:43px}
+ .preview{margin:7px 0 4px;padding:6px 9px}
+ .microfeedback{flex:0 0 auto;font-size:12px;line-height:1.25;margin-top:5px;min-height:0}
+ .aside{grid-column:3;grid-row:1 / span 2;min-height:0}
+ .progresspanel{height:100%;padding:13px 11px}
+ .tubecontainer{height:clamp(140px,31vh,235px)}
+ .tube{height:clamp(112px,25vh,175px);width:78px}
+ .tubelip{top:8px;width:90px}
+ .segbar{grid-template-columns:repeat(5,1fr);gap:5px}
+}
+/* Niedrige Desktop-Fenster: Platz für alle Hilfeschritte erhalten. */
+@media (min-width:881px) and (min-height:600px) and (max-height:740px) {
+ .wrap{padding:5px 10px 7px}
+ .top{margin-bottom:5px;min-height:34px}
+ .pill button{padding:5px 10px}
+ .smallbtn{padding:6px 9px}
+ .layout{row-gap:6px;column-gap:8px}
+ .molecule-panel{padding:7px 11px 5px}
+ .answerpanel{padding:7px 11px}
+ .answerpanel .answerrow input{padding:6px 9px}
+ .helppanel{padding:8px 10px}
+ .hintbody.open{margin-top:5px;padding-top:6px}
+ .hintstep{margin-bottom:5px}
+ .helpcontent p{font-size:11px;margin-bottom:5px}
+ .helpcontent h3{font-size:14px}
+ .microfeedback{font-size:11px}
+}
+
+
+/* Ergänzungen ausschließlich für die Fachfunktionen der Alkene und Alkine;
+   alle gemeinsamen Layout- und Gestaltungseigenschaften stammen unverändert aus Alkan V3. */
+.bond{fill:none}
+.bond.selected{stroke:#1aa8c0;stroke-width:5.8}
+.bond.target{stroke:var(--orange);stroke-width:6}
+.bond.branch{stroke:var(--purple);stroke-width:5}
+.bond.muted{stroke:#becbd7;stroke-width:3.1}
+.atom-hit{fill:transparent;cursor:default}
+.atom-hit.active{cursor:pointer}
+.atom-hit.active:hover,.atom-hit.active:focus{fill:rgba(5,143,156,.17);stroke:#64aeb7;stroke-width:1}
+.atom-point{fill:white;stroke:#a2c3ce;stroke-width:1.6}
+.atom-point.sel{fill:#14a8b9;stroke:white;stroke-width:2}
+.cnum{fill:#185a9b;font-size:13px;font-weight:900;stroke:white;stroke-width:4;paint-order:stroke;stroke-linejoin:round}
+.endpoint{fill:white;font-size:11px;font-weight:900}
+/* Die Interaktionsanweisung erscheint in der Hilfe und benötigt daher keinen eigenen Platz unter dem Molekül. */
+.molnote{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Zusätzliche Eingabebausteine im selben V3-Design. */
+.choicebar{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
+.hselect{border-radius:9px;background:white;border:1px solid #cadbe7;padding:6px 9px;color:#334b62;font-weight:800;max-width:100%;min-width:105px;font-size:12px}
+.selectline{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:7px 0}
+.selectline label{font-size:12px;color:#4b6179;font-weight:750}
+.info{padding:8px 10px;border-left:3px solid #60aeba;background:#eff8f8;border-radius:5px;color:#365d67;font-size:12px;margin-bottom:9px}
+.tinyhint{font-size:11px;color:var(--sub)}
+.buildline{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0;padding:6px;border-radius:9px;border:1px solid var(--line)}
+.buildline .move{padding:3px 7px;border:1px solid #cbdbe6;background:white;color:#52647a;border-radius:6px;font-weight:800}
+.buildline .groupname{font-size:12px;font-weight:800;flex:1}
+/* Sieben Denkphasen benötigen in der gleich großen V3-Hilfespalte zwei Reihen. */
+.hintstep{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.hintstep span{min-width:0}
+/* Im Original sind vier Phasen; für sieben bleibt nur der Hilfebereich selbst scrollbar. */
+@media(min-width:881px) and (min-height:600px){
+ .hintbody.open{overflow-y:hidden}
+ .helpcontent{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+ .hintstep{margin-bottom:8px}
+ .choicebar{gap:6px;margin-top:6px}
+ .choice{padding:6px 9px;font-size:12px}
+ .selectline{margin:5px 0}
+ .hselect{font-size:12px;padding:5px 6px;min-width:85px}
+ .buildline{margin:4px 0;padding:5px 7px}
+ .preview{font-size:15px}
+}
+@media (min-width:881px) and (min-height:600px) and (max-height:740px){
+ .hintstep{gap:4px;margin-bottom:5px}
+ .hintstep span{font-size:10px;padding:3px 5px}
+ .choicebar{margin-top:4px;gap:5px}
+ .selectline{margin:3px 0}
+ .buildline{margin:3px 0;padding:4px 6px}
+}
+@media(max-width:880px),(max-height:599px){
+ .helpcontent{overflow:visible}
+ .hintstep{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+.o-label {fill:#d83e70;font-size:23px;font-weight:800;stroke:white;stroke-width:3px;paint-order:stroke;stroke-linejoin:round;dominant-baseline:middle}
+.o-label.fg-on{fill:#c32a71}
+.bond.fg-bond{stroke:#c32a71;stroke-width:5.5}
+@media (min-width:881px) and (min-height:600px){.hintstep{grid-template-columns:repeat(2,minmax(0,1fr))}.helpcontent{scrollbar-width:thin}}
+@media (min-width:881px) and (min-height:600px) and (max-height:740px){.hintstep span{font-size:10px;padding:3px 4px}}
+
+
+@media (min-width:881px) and (max-width:1070px){.top{flex-wrap:nowrap;gap:7px}.brand .eyebrow{display:none}.brand h1{font-size:clamp(16px,1.95vw,21px);letter-spacing:-.5px}.topright{flex-wrap:nowrap;gap:5px}.pill button{padding:5px 9px}.smallbtn{padding:6px 8px;white-space:nowrap}}
+</style></head><body><canvas aria-hidden="true" id="fx"></canvas><div class="wrap">
+<header class="top"><div class="brand"><div class="eyebrow">⚗ CHEMIE · NOMENKLATUR</div><h1>Alkohole · Aldehyde · Ketone · Carbonsäuren</h1></div><div class="topright"><div aria-label="Schwierigkeitsgrad" class="pill" id="difficulty"><button aria-pressed="true" data-level="easy">Einfach</button><button aria-pressed="false" data-level="medium">Mittel</button><button aria-pressed="false" data-level="hard">Knifflig</button></div><button class="smallbtn" id="restart">↻ Neustart</button></div></header>
+<main class="layout"><div class="content">
+<section class="panel molecule-panel"><div class="sectionhead"><div><span class="stepmark" id="taskNo">AUFGABE 1 / 20</span><h2>Wie heißt dieses Molekül?</h2></div><span class="leveltag" id="typeTag">ORGANIK</span></div><div class="molwrap"><svg aria-label="Skelettformel einer sauerstoffhaltigen organischen Verbindung" class="molecule-svg" id="molSvg" role="img" viewbox="0 0 700 330"></svg></div><div class="molnote" id="molNote"></div></section>
+<section class="panel answerpanel"><form autocomplete="off" id="answerForm"><label for="answer">Dein IUPAC-Name</label><div class="answerrow"><input autocapitalize="none" autocomplete="off" id="answer" placeholder="z. B. 3-Methylhexan-2-ol" spellcheck="false" type="text"/><button class="primary" id="verify" type="submit">Überprüfen ✓</button></div></form><div aria-live="polite" class="feedback" id="feedback" role="status"></div><div class="helprow" hidden="" id="afterCorrect"><button class="primary" id="next">Nächstes Molekül →</button></div></section>
+<section class="panel helppanel"><div class="helphead"><h2>Hilfe: IUPAC-Name gemeinsam herleiten</h2><button aria-expanded="false" class="secondary" id="helpToggle">Hilfe öffnen</button></div><div class="hintbody" id="hintbody"><div class="hintstep" id="hintsteps"></div><div class="helpcontent" id="helpcontent"></div><div aria-live="polite" class="microfeedback" id="minifb" role="status"></div></div></section>
+</div><aside class="aside"><section class="panel progresspanel"><h2>Dein Reagenzglas</h2><div class="tubecontainer"><div class="tubelip"></div><div class="tube" id="tube"><div class="liquid" id="liquid"><span class="bubble" style="left:15%;width:9px;height:9px;animation-delay:.3s"></span><span class="bubble" style="left:60%;width:6px;height:6px;animation-delay:1.4s"></span><span class="bubble" style="left:43%;width:10px;height:10px;animation-delay:2.1s"></span></div><div class="shine"></div></div></div><div class="tube-score" id="scoreText">0 / 20</div><div class="tube-caption">Richtige Molekülnamen</div><div class="segbar" id="segbar"></div><div class="complete" id="complete"><div class="big">🎉</div><h2>Labor gemeistert!</h2><p>20 Moleküle richtig benannt!</p><button class="primary" id="playAgain">Neue Runde starten ↻</button></div></section></aside></main>
+</div>
+<script>
+'use strict';
+const $=q=>document.querySelector(q),NS='http://www.w3.org/2000/svg';
+const ROOT=['','Meth','Eth','Prop','But','Pent','Hex','Hept','Oct','Non','Dec'];
+const GROUP=['','methyl','ethyl'];
+const MULT=['','','di','tri','tetra'];
+const TYPES={alcohol:{label:'ALKOHOL',word:'Alkohol',feature:'Hydroxygruppe (–OH)'},aldehyde:{label:'ALDEHYD',word:'Aldehyd',feature:'Aldehydgruppe (–CHO)'},ketone:{label:'KETON',word:'Keton',feature:'Ketogruppe (>C=O)'},acid:{label:'CARBONSÄURE',word:'Carbonsäure',feature:'Carboxygruppe (–COOH)'}};
+const STEPS=['Funktionelle Gruppe','Hauptkette','Seitenketten','Nummerierung','Positionen','Mehrfachbindungen','E/Z','Name bauen'];
+const shuffle=a=>{let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const rand=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const escapeH=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sig=(a,b)=>a<b?`${a}-${b}`:`${b}-${a}`;
+const cmp=(a,b)=>{for(let i=0;i<Math.max(a.length,b.length);i++){let d=(a[i]??999)-(b[i]??999);if(d)return d}return 0};
+const cap=s=>String(s).replace(/[a-zäöü]/i,m=>m.toUpperCase());
+const norm=s=>String(s).normalize('NFKC').trim().replace(/[‐‑‒–—−]/g,'-').replace(/\s+/g,'').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue');
+const bare=s=>norm(s).replace(/[,\-]/g,'');
+const stereoRx=/^\((?:[EZ]|(?:\d+[EZ],)*\d+[EZ])\)-/i;
+const TYPES_ORDER=['alcohol','aldehyde','ketone','acid'];
+let S={level:'easy',tasks:[],index:0,score:0,solved:false,hints:false,stage:0,selected:[],path:null,branches:[],branchIndex:0,ordered:[],positions:[],posIndex:0,ezEntries:[],ezIndex:0,builderRoot:'',builderSuffix:'',builderOrder:[],builderOptions:null,task:null,best:null,coords:null,groupDone:false};
+
+// Jedes Molekül besitzt genau eine funktionsbestimmende Gruppe. Diese ist ein eigener
+// chemischer Bestandteil; –COOH zählt als EINE Carboxygruppe (mit C=O und O–H).
+function makeMol(spec){
+ const {n,ds,ts,branches,fg}=spec,adj=Array.from({length:n},()=>[]),edges=[];
+ const add=(a,b,order=1)=>{let e={id:edges.length,a,b,order};edges.push(e);adj[a].push({v:b,e});adj[b].push({v:a,e})};
+ for(let i=0;i<n-1;i++)add(i,i+1,ds.includes(i+1)?2:ts.includes(i+1)?3:1);
+ for(const [p,len] of branches){let last=p-1;for(let k=0;k<len;k++){let next=adj.length;adj.push([]);add(last,next);last=next}}
+ const ez={};for(const [p,c] of Object.entries(spec.ez||{})){const e=edges[Number(p)-1];if(e&&e.order===2)ez[e.id]=c}
+ return {spec,adj,edges,spine:Array.from({length:n},(_,i)=>i),fg:{type:fg.type,atom:fg.pos-1},ez,n};
+}
+function pathEdges(path){return new Set(path.slice(1).map((v,i)=>sig(v,path[i])))}
+function branchComponents(m,path){
+ const inside=new Set(path),bs=[];
+ for(let i=0;i<path.length;i++)for(const item of m.adj[path[i]]){
+  if(inside.has(item.v))continue;
+  let stack=[[item.v,path[i]]],nodes=[],straight=true;
+  while(stack.length){let [u,parent]=stack.pop();nodes.push(u);let rest=m.adj[u].filter(x=>!inside.has(x.v));if(rest.length>2)straight=false;
+   for(let v of rest)if(v.v!==parent){if(v.e.order!==1)straight=false;stack.push([v.v,u])}
+  }
+  bs.push({anchor:path[i],first:item.v,loc:i+1,len:nodes.length,nodes,straight});
+ }
+ return bs;
+}
+function groupBranches(bs){let map=new Map();for(let b of bs){if(!map.has(b.len))map.set(b.len,[]);map.get(b.len).push(b.loc)}
+ return [...map].map(([len,locs])=>({len,locs:locs.sort((a,b)=>a-b),name:GROUP[len],prefix:MULT[locs.length]||''})).sort((a,b)=>a.name.localeCompare(b.name,'de'));
+}
+function pathInfo(m,path){
+ if(!path.includes(m.fg.atom)||path.length>10||path.length<3)return null;
+ const keys=pathEdges(path);if(m.edges.some(e=>e.order>1&&!keys.has(sig(e.a,e.b))))return null;
+ if((m.fg.type==='acid'||m.fg.type==='aldehyde')&&path[0]!==m.fg.atom)return null;
+ const bs=branchComponents(m,path);if(bs.some(b=>!b.straight||b.len>2))return null;
+ const d=[],t=[];
+ for(let i=0;i<path.length-1;i++){let e=m.adj[path[i]].find(x=>x.v===path[i+1])?.e;if(!e)return null;if(e.order===2)d.push(i+1);if(e.order===3)t.push(i+1)}
+ const grouped=groupBranches(bs),locs=bs.map(x=>x.loc).sort((a,b)=>a-b);
+ return {path,bs,d,t,fgLoc:path.indexOf(m.fg.atom)+1,grouped,locs,alphaLoc:grouped.flatMap(g=>g.locs)};
+}
+// Die funktionelle Hauptgruppe erhält bei gleicher Hauptkettenlänge die kleinste
+// Nummer. Erst danach entscheiden die Positionszahlen der Mehrfachbindungen.
+function compareInfo(a,b){return b.path.length-a.path.length || a.fgLoc-b.fgLoc || cmp(a.d,b.d) || cmp(a.t,b.t) || b.bs.length-a.bs.length || cmp(a.locs,b.locs) || cmp(a.alphaLoc,b.alphaLoc)}
+function enumerate(m){
+ let leaves=m.adj.map((v,i)=>v.length===1?i:-1).filter(x=>x>=0),arr=[];
+ for(let i=0;i<leaves.length;i++)for(let j=i+1;j<leaves.length;j++){
+  let stack=[[leaves[i],-1,[leaves[i]]]],path=null;
+  while(stack.length){let [v,prev,p]=stack.pop();if(v===leaves[j]){path=p;break}for(let a of m.adj[v])if(a.v!==prev)stack.push([a.v,v,p.concat(a.v)])}
+  if(!path)continue;for(let p of [path,[...path].reverse()]){let inf=pathInfo(m,p);if(inf)arr.push(inf)}
+ }
+ return arr.sort(compareInfo);
+}
+function nameSuffix(info,type){
+ let {d,t,fgLoc}=info,unsat=d.length+t.length>0,ext='';
+ if(!unsat)ext='an';
+ else{
+  if(d.length>=2||t.length>=2)ext+='a';
+  if(d.length)ext+='-'+d.join(',')+'-'+(d.length===1?'en':MULT[d.length]+'en');
+  if(t.length)ext+='-'+t.join(',')+'-'+(t.length===1?'in':MULT[t.length]+'in');
+ }
+ switch(type){
+  case 'alcohol':return ext+'-'+fgLoc+'-ol';
+  case 'ketone':return ext+'-'+fgLoc+'-on';
+  case 'aldehyde':return ext+'al';
+  case 'acid':return ext+'säure';
+ }
+}
+function nameParts(m,info){
+ const sub=info.grouped.map((g,i)=>g.locs.join(',')+'-'+(i===0?cap(g.prefix+g.name):g.prefix+g.name)).join('-');
+ const root=ROOT[info.path.length],suffix=nameSuffix(info,m.fg.type);
+ const st=info.d.map(loc=>{let e=m.adj[info.path[loc-1]].find(x=>x.v===info.path[loc]).e;return {loc,config:m.ez[e.id]}}).filter(x=>x.config);
+ let stereo='';if(st.length){stereo=info.d.length===1?`(${st[0].config})-`:`(${st.map(x=>x.loc+x.config).join(',')})-`}
+ return {sub,root,suffix,stereo,name:stereo+sub+(sub?root.toLowerCase():root)+suffix};
+}
+function functionalValence(m,atom){if(atom!==m.fg.atom)return 0;return m.fg.type==='alcohol'?1:m.fg.type==='acid'?3:2}
+function valence(m,i){return m.adj[i].reduce((v,x)=>v+x.e.order,0)+functionalValence(m,i)}
+function randomSpec(level,type,mode){
+ const p={easy:{n:[4,7],b:[0,1],bl:[1]},medium:{n:[5,9],b:[0,2],bl:[1,1,1,2]},hard:{n:[7,10],b:[1,3],bl:[1,1,2]}}[level];
+ const n=rand(...p.n),fgPos=(type==='acid'||type==='aldehyde')?(Math.random()<.5?1:n):type==='ketone'?rand(2,n-1):rand(1,n);
+ let kinds=mode==='d'?['d']:mode==='t'?['t']:mode==='dt'?['d','t']:mode==='dd'?['d','d']:mode==='tt'?['t','t']:[];
+ const picked=[];
+ for(let k of kinds){let poss=shuffle(Array.from({length:n-1},(_,i)=>i+1)).filter(pos=>!picked.some(x=>Math.abs(x.pos-pos)<=1)&&![pos,pos+1].includes(fgPos));if(!poss.length)return null;let pos=poss[0];picked.push({pos,kind:k})}
+ const ds=picked.filter(x=>x.kind==='d').map(x=>x.pos).sort((a,b)=>a-b),ts=picked.filter(x=>x.kind==='t').map(x=>x.pos).sort((a,b)=>a-b);
+ const branches=[],num=rand(...p.b);let allowed=[];
+ for(let at=2;at<n;at++){if(at===fgPos)continue;if([...ds,...ts].some(x=>x===at||x===at-1))continue;allowed.push(at)}
+ for(let k=0;k<num;k++){
+  let choices=shuffle(allowed).filter(at=>branches.filter(b=>b[0]===at).length<(level==='hard'?2:1));if(!choices.length)break;
+  let at=choices[0],len=p.bl[rand(0,p.bl.length-1)];
+  if(len>=Math.min(at,n-at+1))len=1;
+  branches.push([at,len]);
+ }
+ const ez={};for(let pos of ds){if(pos!==1&&pos!==n-1)ez[pos]=Math.random()<.5?'E':'Z'};
+ return {n,ds,ts,branches,fg:{type,pos:fgPos},ez};
+}
+function materialize(spec){
+ let m=makeMol(spec);
+ if(m.adj.some((_,i)=>valence(m,i)>4))return null;
+ let candidates=enumerate(m);if(!candidates.length)return null;
+ let best=candidates[0];if(best.path.length!==spec.n||best.path.length>10)return null;
+ if(best.path.some(i=>i>=spec.n))return null;
+ // Der gezeichnete Stamm muss immer wirklich die systematisch bevorzugte Hauptkette sein.
+ let raw=pathInfo(m,m.spine),rev=pathInfo(m,[...m.spine].reverse());if(!raw&&!rev)return null;
+ const names=new Set(candidates.filter(i=>compareInfo(i,best)===0).map(i=>nameParts(m,i).name));if(names.size!==1)return null;
+ m.best=best;m.name=nameParts(m,best).name;m.kind=TYPES[m.fg.type].label;
+ return m;
+}
+// Jede Aufgabe ist ein anderer Struktur-/Namensfall. Je fünf pro Stoffklasse.
+const PLAN={easy:['0','0','0','0','d'],medium:['0','0','d','t','d'],hard:['0','d','t','dt','dd']};
+function generatePool(level){
+ let items=[],seen=new Set();for(let type of TYPES_ORDER)for(let mode of PLAN[level]){
+  let found=null;for(let k=0;k<7000;k++){
+   let spec=randomSpec(level,type,mode);if(!spec)continue;
+   let m=materialize(spec);if(!m||seen.has(norm(m.name)))continue;
+   // Nur Konstitutionen mit eindeutig definierbarer Hauptgruppe, ohne doppelte FG.
+   seen.add(norm(m.name));found=m;break;
+  }
+  if(!found)throw new Error(`Kein Aufgabenbeispiel generierbar: ${level} ${type} ${mode}`);
+  items.push(found);
+ }
+ return shuffle(items);
+}
+
+// Molekülprojektion: Kohlenstoffgerüst als Skelettformel, O-Atome und OH explizit.
+function calcCoords(m){
+ const n=m.n,L=67;let best=null,bestScore=Infinity;
+ const cross=(a,b,c)=>(b.x-a.x)*(c.y-a.y)-(b.y-a.y)*(c.x-a.x);
+ const crossSeg=(a,b,c,d)=>cross(a,b,c)*cross(a,b,d)<-1&&cross(c,d,a)*cross(c,d,b)<-1;
+ for(let trial=0;trial<130;trial++){
+  let angle=Array(n-1).fill(0),delta=Array(n-1).fill(0);
+  for(let i=1;i<n-1;i++){
+   if(m.edges[i-1].order===3||m.edges[i].order===3)delta[i]=0;
+   else if(m.edges[i-1].order===2&&m.spec.ez[i]){delta[i]=m.spec.ez[i]==='Z'?delta[i-1]:-delta[i-1];if(!delta[i])delta[i]=(Math.random()<.5?-1:1)*Math.PI/3}
+   else delta[i]=(Math.random()<.5?-1:1)*Math.PI/3;
+   angle[i]=angle[i-1]+delta[i];
+  }
+  let pts=Array(m.adj.length);pts[0]={x:0,y:0};for(let i=1;i<n;i++)pts[i]={x:pts[i-1].x+L*Math.cos(angle[i-1]),y:pts[i-1].y+L*Math.sin(angle[i-1])};
+  let stereoOK=true;
+  for(let [pos,want] of Object.entries(m.spec.ez||{})){
+   let i=Number(pos)-1;if(i<1||i>=n-2)continue;
+   let c1=cross(pts[i],pts[i+1],pts[i-1]),c2=cross(pts[i],pts[i+1],pts[i+2]);
+   if((c1*c2>0?'Z':'E')!==want){stereoOK=false;break}
+  }
+  if(!stereoOK)continue;
+  let atCount=new Map(),okay=true;
+  for(let [at,len] of m.spec.branches){
+   let ix=at-1,v=pts[ix],prev=pts[ix-1],next=pts[ix+1];let ax=(v.x-prev.x)/L+(v.x-next.x)/L,ay=(v.y-prev.y)/L+(v.y-next.y)/L;
+   let dis=Math.hypot(ax,ay);if(dis<.1){ax=0;ay=1;dis=1}ax/=dis;ay/=dis;
+   let used=atCount.get(ix)||0;atCount.set(ix,used+1);
+   const sameAtomBranches=m.spec.branches.filter(b=>b[0]===at).length;
+   if(sameAtomBranches>=2){let ang=(used===0?-40:40)*Math.PI/180;
+    [ax,ay]=[ax*Math.cos(ang)-ay*Math.sin(ang),ax*Math.sin(ang)+ay*Math.cos(ang)];}
+   let parent=ix,entry=m.adj[ix].find(x=>x.v>=n&&!pts[x.v]);if(!entry){okay=false;break}
+   let u=entry.v,last=v,vec={x:ax,y:ay};
+   for(let k=0;k<len;k++){
+    pts[u]={x:last.x+L*vec.x,y:last.y+L*vec.y};
+    let dest=m.adj[u].find(x=>x.v!==parent)?.v;parent=u;last=pts[u];u=dest;
+    if(k===0&&len>1){let turn=trial%2===0?Math.PI/3:-Math.PI/3;vec={x:ax*Math.cos(turn)-ay*Math.sin(turn),y:ax*Math.sin(turn)+ay*Math.cos(turn)}}
+   }
+  }
+  if(!okay||pts.some(p=>!p))continue;
+  let penalty=0,connected=(i,j)=>m.adj[i].some(x=>x.v===j);
+  for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++)if(!connected(i,j)){
+   let d=Math.hypot(pts[i].x-pts[j].x,pts[i].y-pts[j].y);
+   // Sehr nahe, aber nicht verbundene Atome sehen sonst wie ein Ring aus.
+   if(d<L*1.12)penalty+=(L*1.12-d)**2*3.5+450;
+  }
+  for(let i=0;i<m.edges.length;i++)for(let j=i+1;j<m.edges.length;j++){
+   let a=m.edges[i],b=m.edges[j];if([a.a,a.b].some(k=>k===b.a||k===b.b))continue;
+   if(crossSeg(pts[a.a],pts[a.b],pts[b.a],pts[b.b]))penalty+=8500;
+  }
+  let xs=pts.map(p=>p.x),ys=pts.map(p=>p.y),w=Math.max(...xs)-Math.min(...xs),h=Math.max(...ys)-Math.min(...ys);
+  let ratio=w/(h+60);penalty+=ratio<1.3?(1.3-ratio)**2*1200:ratio>3.9?(ratio-3.9)**2*1000:0;
+  // Heteroatome gehören zur Geometrie-Bewertung: vermeide die Kollision
+  // einer OH-, HO- oder O-Beschriftung mit der restlichen Kohlenstoffkette.
+  penalty+=groupCoords(m,pts).score*1.4;
+  penalty+=h*.5+w*.06;
+  if(pts[n-1].x<pts[0].x+L)penalty+=1000;
+  if(penalty<bestScore){best=pts;bestScore=penalty}
+ }
+ return best||Array.from({length:m.adj.length},(_,i)=>({x:i*67,y:(i%2)*25}));
+}
+function unit(p,q){let dx=q.x-p.x,dy=q.y-p.y,z=Math.hypot(dx,dy)||1;return {x:dx/z,y:dy/z}}
+function groupCoords(m,pts){
+ // In der üblichen 2D-Skelettformel werden trigonal-planare C-Atome mit
+ // drei Bindungen im 120°-Winkel gezeichnet; die physikalischen Bindungswinkel
+ // tetraedrischer C-Atome sind 3D und werden schematisch projiziert.
+ const atom=m.fg.atom,p=pts[atom],dirs=m.adj[atom].map(x=>unit(p,pts[x.v]));
+ const norm=v=>{let l=Math.hypot(v.x,v.y)||1;return {x:v.x/l,y:v.y/l}};
+ const rot=(v,a)=>({x:v.x*Math.cos(a)-v.y*Math.sin(a),y:v.x*Math.sin(a)+v.y*Math.cos(a)});
+ const away=norm({x:-dirs.reduce((z,d)=>z+d.x,0),y:-dirs.reduce((z,d)=>z+d.y,0)});
+ const half60=Math.PI/3,L=67;
+ const candidates=[];
+ const build=items=>items.map(({kind,order,dir})=>{
+  let end={x:p.x+L*dir.x,y:p.y+L*dir.y};
+  // Die O-Position, nicht die Mitte des gesamten Schriftzuges, ist Bindungsende.
+  // Zeigt die Bindung nach links, schreibe HO statt OH: der Sauerstoff bleibt
+  // auf der Seite des Kohlenstoffs, mit dem er verbunden ist.
+  const left=kind==='OH'&&dir.x<-.12;
+  return {kind,order,dir,from:p,end,display:kind==='OH'?(left?'HO':'OH'):'O',
+   textX:end.x+(kind==='OH'?(left?-9:9):0),textY:end.y};
+ });
+ if(m.fg.type==='acid'){
+  // C-Atom der Carboxygruppe: alle drei Bindungsrichtungen liegen 120°
+  // auseinander. Beide spiegelbildlichen Varianten bleiben möglich.
+  candidates.push(build([{kind:'O',order:2,dir:rot(away,-half60)},
+                         {kind:'OH',order:1,dir:rot(away,half60)}]));
+  candidates.push(build([{kind:'O',order:2,dir:rot(away,half60)},
+                         {kind:'OH',order:1,dir:rot(away,-half60)}]));
+ }else if(dirs.length===1){
+  // Terminales Aldehyd-C bzw. Alkohol-C: C–C/O ≈ 120° in der 2D-Darstellung.
+  candidates.push(build([{kind:m.fg.type==='alcohol'?'OH':'O',order:m.fg.type==='alcohol'?1:2,dir:rot(away,-half60)}]));
+  candidates.push(build([{kind:m.fg.type==='alcohol'?'OH':'O',order:m.fg.type==='alcohol'?1:2,dir:rot(away,half60)}]));
+ }else if(dirs.length===2){
+  const sum=Math.hypot(dirs[0].x+dirs[1].x,dirs[0].y+dirs[1].y);
+  let options=sum>.05?[away]:[rot(dirs[0],Math.PI/2),rot(dirs[0],-Math.PI/2)];
+  for(let dir of options)candidates.push(build([{kind:m.fg.type==='alcohol'?'OH':'O',order:m.fg.type==='alcohol'?1:2,dir}]));
+ }else{
+  // OH an einem tertiären C: den größten freien Winkelsektor wählen.
+  let ang=dirs.map(d=>Math.atan2(d.y,d.x)).sort((a,b)=>a-b);
+  for(let i=0;i<ang.length;i++){
+   let a=ang[i],b=ang[(i+1)%ang.length]+(i===ang.length-1?Math.PI*2:0);
+   candidates.push(build([{kind:'OH',order:1,dir:{x:Math.cos((a+b)/2),y:Math.sin((a+b)/2)}}]));
+  }
+ }
+ const dPointSegment=(pt,a,b)=>{
+  let vx=b.x-a.x,vy=b.y-a.y,len=vx*vx+vy*vy||1;
+  let t=Math.max(0,Math.min(1,((pt.x-a.x)*vx+(pt.y-a.y)*vy)/len));
+  return Math.hypot(pt.x-(a.x+t*vx),pt.y-(a.y+t*vy));
+ };
+ const score=extras=>{
+  let s=0;
+  for(const ex of extras){
+   // O-Anbindung, H-Teil des Schriftzuges und die gesamte Textfläche
+   // dürfen nicht in die restliche Kohlenstoffstruktur hineinragen.
+   let labelPoints=[ex.end];
+   if(ex.kind==='OH')labelPoints.push({x:ex.end.x+(ex.display==='HO'?-18:18),y:ex.end.y});
+   for(const q of labelPoints){
+    for(let i=0;i<pts.length;i++)if(i!==atom){
+     let d=Math.hypot(q.x-pts[i].x,q.y-pts[i].y);
+     if(d<48)s+=(48-d)**2*2.7;
+    }
+    for(const bond of m.edges){
+     if(bond.a===atom||bond.b===atom)continue;
+     let d=dPointSegment(q,pts[bond.a],pts[bond.b]);
+     if(d<25)s+=(25-d)**2*3;
+    }
+   }
+  }
+  if(extras.length>1){let a=extras[0].end,b=extras[1].end;
+   let d=Math.hypot(a.x-b.x,a.y-b.y);if(d<55)s+=(55-d)**2*4;}
+  return s;
+ };
+ candidates.sort((a,b)=>score(a)-score(b));
+ const result=candidates[0]||[];
+ // Ein zusätzliches numerisches Feld lässt die Projektion in calcCoords
+ // bewerten, ohne Informationen zur funktionellen Gruppe preiszugeben.
+ result.score=score(result);
+ return result;
+}
+function svgEl(tag,attrs={},parent=$('#molSvg'),str){const el=document.createElementNS(NS,tag);for(let [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(str!==undefined)el.textContent=str;parent.appendChild(el);return el}
+function getMultiples(m,path){let arr=[];for(let i=0;i<path.length-1;i++){let e=m.adj[path[i]].find(x=>x.v===path[i+1])?.e;if(e?.order>1)arr.push({e,order:e.order,loc:i+1,config:m.ez[e.id]||null})}return arr}
+function numberLabelCoords(m,pts,extras,chain,atom,used){
+ // Positioniere Positionszahlen im freien Winkelbereich: nie direkt auf –OH oder C=O.
+ const point=pts[atom],n=chain.indexOf(atom),prev=pts[chain[Math.max(n-1,0)]],next=pts[chain[Math.min(n+1,chain.length-1)]];
+ let vx=point.x-(prev.x+next.x)/2,vy=point.y-(prev.y+next.y)/2,len=Math.hypot(vx,vy);
+ if(len<5){vx=0;vy=-1;len=1}const pref={x:vx/len,y:vy/len};
+ const dSeg=(p,a,b)=>{let dx=b.x-a.x,dy=b.y-a.y,den=dx*dx+dy*dy||1,t=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.y-a.y)*dy)/den));return Math.hypot(p.x-(a.x+t*dx),p.y-(a.y+t*dy))};
+ let best=null,lowest=1e20;
+ for(let k=0;k<32;k++){
+  let a=k*Math.PI/16,dir={x:Math.cos(a),y:Math.sin(a)},candidate={x:point.x+dir.x*28,y:point.y+dir.y*28};
+  let score=8*(1-(dir.x*pref.x+dir.y*pref.y));
+  for(let bond of m.edges){let dist=dSeg(candidate,pts[bond.a],pts[bond.b]);if(dist<17)score+=(17-dist)**2*2.7}
+  for(let ex of extras){let dist=dSeg(candidate,ex.from,ex.end);if(dist<18)score+=(18-dist)**2*3;
+   let od=Math.hypot(candidate.x-ex.end.x,candidate.y-ex.end.y);if(od<25)score+=(25-od)**2*3}
+  for(let j=0;j<pts.length;j++)if(j!==atom){let dis=Math.hypot(candidate.x-pts[j].x,candidate.y-pts[j].y);if(dis<24)score+=(24-dis)**2*1.5}
+  for(let old of used){let dis=Math.hypot(candidate.x-old.x,candidate.y-old.y);if(dis<22)score+=(22-dis)**2*2}
+  if(score<lowest){lowest=score;best=candidate}
+ }
+ return best;
+}
+function drawMol(){
+ let m=S.task;if(!m)return;let svg=$('#molSvg');svg.replaceChildren();let pts=S.coords||(S.coords=calcCoords(m)),extras=groupCoords(m,pts),all=pts.concat(extras.map(x=>x.end),extras.filter(x=>x.kind==='OH').map(x=>({x:x.textX+(x.display==='HO'?-17:17),y:x.textY})));
+ let xs=all.map(p=>p.x),ys=all.map(p=>p.y),pad=64,loX=Math.min(...xs)-pad,hiX=Math.max(...xs)+pad,loY=Math.min(...ys)-pad,hiY=Math.max(...ys)+pad;
+ svg.setAttribute('viewBox',`${loX} ${loY} ${hiX-loX} ${hiY-loY}`);
+ let path=S.solved?S.best.path:S.path,main=path?pathEdges(path):new Set(),selected=pathEdges(S.selected);
+ let highlightBranch=S.hints&&!S.solved&&S.stage===2?S.branches[S.branchIndex]:null;
+ let targetE=S.hints&&!S.solved&&S.stage===4?S.positions[S.posIndex]?.edge:null;
+ let ezE=S.hints&&!S.solved&&S.stage===6?S.ezEntries[S.ezIndex]?.e:null;
+ const group=svgEl('g',{},svg);
+ for(let e of m.edges){let key=sig(e.a,e.b),cls='bond';
+  if(S.solved)cls+=main.has(key)?' main':' branch';
+  else if(S.hints&&S.stage===1&&selected.has(key))cls+=' selected';
+  else if((targetE&&e.id===targetE.id)||(ezE&&e.id===ezE.id))cls+=' target';
+  else if(S.hints&&S.stage>=2&&highlightBranch&&(highlightBranch.nodes.includes(e.a)||highlightBranch.nodes.includes(e.b))&&!main.has(key))cls+=' branch';
+  else if(S.hints&&S.stage>=2)cls+=main.has(key)?' main':' muted';
+  let p=pts[e.a],q=pts[e.b],d=unit(p,q),nx=-d.y,ny=d.x;
+  if(e.order===1)svgEl('line',{x1:p.x,y1:p.y,x2:q.x,y2:q.y,class:cls},group);
+  if(e.order===2)for(let s of [-1,1])svgEl('line',{x1:p.x+nx*s*4.4,y1:p.y+ny*s*4.4,x2:q.x+nx*s*4.4,y2:q.y+ny*s*4.4,class:cls},group);
+  if(e.order===3){svgEl('line',{x1:p.x,y1:p.y,x2:q.x,y2:q.y,class:cls},group);for(let s of [-1,1])svgEl('line',{x1:p.x+nx*s*7+d.x*6,y1:p.y+ny*s*7+d.y*6,x2:q.x+nx*s*7-d.x*6,y2:q.y+ny*s*7-d.y*6,class:cls},group)}
+ }
+ let markGroup=S.solved||(S.hints&&S.stage>=1);
+ for(let ex of extras){let p=ex.from,q=ex.end,d=unit(p,q),nx=-d.y,ny=d.x;
+  // Die Linie endet vor dem Elementbuchstaben, damit sie ihn nicht durchstreicht.
+  let qcut={x:q.x-d.x*15,y:q.y-d.y*15},cls='bond'+(markGroup?' fg-bond':'');
+  if(ex.order===1)svgEl('line',{x1:p.x,y1:p.y,x2:qcut.x,y2:qcut.y,class:cls},group);
+  else for(let s of [-1,1])svgEl('line',{x1:p.x+nx*s*3.4,y1:p.y+ny*s*3.4,x2:qcut.x+nx*s*3.4,y2:qcut.y+ny*s*3.4,class:cls},group);
+  svgEl('text',{x:ex.textX,y:ex.textY,'text-anchor':'middle',class:'o-label'+(markGroup?' fg-on':''),
+    'data-fg-text':ex.display},svg,ex.display);
+ }
+ if(S.hints&&!S.solved&&S.stage===3&&S.path){let a=pts[S.path[0]],b=pts[S.path.at(-1)];[[a,'#2474b7','A'],[b,'#d57b18','B']].forEach(([p,c,s])=>{svgEl('circle',{cx:p.x,cy:p.y,r:13,fill:c,stroke:'white','stroke-width':2},svg);svgEl('text',{x:p.x,y:p.y+4,'text-anchor':'middle',class:'endpoint'},svg,s)})}
+ if((S.hints&&S.stage>=4)||S.solved){let chain=S.solved?S.best.path:S.ordered;if(chain&&chain.length){let used=[];
+  for(let i=0;i<chain.length;i++){
+   let pos=numberLabelCoords(m,pts,extras,chain,chain[i],used);used.push(pos);
+   svgEl('text',{x:pos.x,y:pos.y+4,'text-anchor':'middle',class:'cnum'},svg,String(i+1));
+  }
+ }}
+ let selectable=S.hints&&!S.solved&&S.stage===1;
+ for(let i=0;i<pts.length;i++){
+  let p=pts[i];if(selectable)svgEl('circle',{cx:p.x,cy:p.y,r:S.selected.includes(i)?6:4,class:'atom-point'+(S.selected.includes(i)?' sel':'')},svg);
+  let hit=svgEl('circle',{cx:p.x,cy:p.y,r:17,class:'atom-hit'+(selectable?' active':''),role:selectable?'button':'presentation',tabindex:selectable?'0':'-1','aria-label':`C-Atom ${i+1}`},svg);
+  if(selectable){hit.addEventListener('click',()=>chooseAtom(i));hit.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();chooseAtom(i)}})}
+ }
+}
+function chooseAtom(i){if(!S.hints||S.solved||S.stage!==1)return;let sel=S.selected;
+ if(sel.length&&sel.at(-1)===i){sel.pop();drawMol();updateCount();return}
+ if(sel.includes(i)){hintFb('Ein C-Atom darf innerhalb der Hauptkette nicht zweimal vorkommen.');return}
+ if(sel.length&&!S.task.adj[sel.at(-1)].some(x=>x.v===i)){hintFb('Nur direkt verbundene C-Atome bilden eine zusammenhängende Kette.');return}
+ sel.push(i);hintFb('');drawMol();updateCount();
+}
+function hintFb(t){$('#minifb').textContent=t}
+function toggleHelp(){S.hints=!S.hints;$('#hintbody').classList.toggle('open',S.hints);$('#helpToggle').textContent=S.hints?'Hilfe schließen':'Hilfe öffnen';$('#helpToggle').setAttribute('aria-expanded',String(S.hints));if(S.hints)renderHelp();drawMol()}
+function nextStage(){S.stage++;renderHelp();drawMol()}
+function renderHelp(){
+ if(!S.hints)return;
+ $('#hintsteps').innerHTML=STEPS.map((v,i)=>`<span class="${i===S.stage?'now':i<S.stage?'done':''}">${i+1} · ${v}</span>`).join('');
+ const el=$('#helpcontent');hintFb('');
+ if(S.solved){el.innerHTML='<h3>Richtig!</h3><p>Die Hauptkette und die funktionelle Gruppe sind hervorgehoben. Weiter geht es mit dem nächsten Molekül.</p>';return}
+ if(S.stage===0){
+  el.innerHTML=`<h3>1 · Funktionelle Gruppe erkennen</h3><p>Welche Stoffklasse ergibt sich aus der <strong>sichtbaren funktionellen Gruppe</strong>? Betrachte die O-Atome und ihre Bindungen genau.</p><div class="choicebar">${TYPES_ORDER.map(k=>`<button class="choice" data-fg="${k}">${TYPES[k].word}</button>`).join('')}</div>`;
+  el.querySelectorAll('[data-fg]').forEach(b=>b.onclick=()=>{if(b.dataset.fg!==S.task.fg.type){hintFb('Sieh genau hin: –OH, –CHO, >C=O innerhalb der Kette oder –COOH? Eine Carboxygruppe zählt als zusammengehörige Gruppe.');return}S.groupDone=true;$('#typeTag').textContent=S.task.kind;nextStage()});
+ }else if(S.stage===1){
+  el.innerHTML=`<h3>2 · Hauptkette finden</h3><p>Markiere durch Anklicken die <strong>längste zusammenhängende C-Kette mit der funktionellen Gruppe</strong>. Doppel- und Dreifachbindungen gehören ebenfalls in die Hauptkette.</p><div class="counter" id="chainCount">0 C-Atome</div><div class="helprow"><button class="secondary" id="undoChain">↶ Zurück</button><button class="secondary" id="clearChain">Löschen</button><button class="primary" id="checkChain">Kette prüfen →</button></div>`;
+  $('#undoChain').onclick=()=>{S.selected.pop();drawMol();updateCount()};$('#clearChain').onclick=()=>{S.selected=[];drawMol();updateCount()};$('#checkChain').onclick=checkChain;updateCount();
+ }else if(S.stage===2){
+  let b=S.branches[S.branchIndex];if(!b){el.innerHTML='<h3>3 · Seitenketten</h3><p>Gibt es C-Atome außerhalb der markierten Hauptkette?</p><div class="choicebar"><button class="choice" id="noBranches">Keine Seitenketten</button></div>';$('#noBranches').onclick=nextStage;return}
+  el.innerHTML=`<h3>3 · Seitenketten benennen</h3><p>Bestimme die <strong>violett markierte</strong> unverzweigte Seitenkette. Zähle ausschließlich ihre C-Atome.</p><div class="counter">Seitenkette ${S.branchIndex+1} von ${S.branches.length}</div><div class="choicebar"><button class="choice" data-l="1">Methyl</button><button class="choice" data-l="2">Ethyl</button></div>`;
+  el.querySelectorAll('[data-l]').forEach(x=>x.onclick=()=>{if(+x.dataset.l!==b.len){hintFb('Zähle die Eckpunkte und Enden der violetten Seitenkette.');return}S.branchIndex++;if(S.branchIndex===S.branches.length)nextStage();else{renderHelp();drawMol()}});
+ }else if(S.stage===3){
+  el.innerHTML='<h3>4 · Nummerierungsrichtung</h3><p>Von welchem Ende muss gezählt werden? Zuerst erhält die <strong>funktionelle Gruppe</strong> die kleinstmögliche Positionszahl, erst danach die Mehrfachbindungen und Seitenketten.</p><div class="choicebar"><button class="choice" data-dir="0">Von A nach B</button><button class="choice" data-dir="1">Von B nach A</button></div>';
+  el.querySelectorAll('[data-dir]').forEach(x=>x.onclick=()=>{
+   let path=+x.dataset.dir?[...S.path].reverse():[...S.path];let info=pathInfo(S.task,path),other=pathInfo(S.task,[...path].reverse());
+   if(!info||other&&compareInfo(info,other)>0){hintFb('Bei der Nummerierung hat die funktionelle Gruppe Vorrang. Vergleiche erst danach Doppel-/Dreifachbindungen.');return}
+   S.ordered=path;S.positions=[{kind:'fg',loc:info.fgLoc}].concat(getMultiples(S.task,path).map(e=>({...e,kind:'bond',edge:e.e})));S.posIndex=0;
+   S.ezEntries=getMultiples(S.task,path).filter(x=>x.order===2);S.ezIndex=0;nextStage();
+  });
+ }else if(S.stage===4){
+  let p=S.positions[S.posIndex];if(!p){nextStage();return}
+  const fg=p.kind==='fg',term=fg?TYPES[S.task.fg.type].feature:(p.order===2?'Doppelbindung':'Dreifachbindung');
+  el.innerHTML=`<h3>5 · Position bestimmen</h3><p>Welche Positionszahl erhält ${fg?'die <strong>funktionelle Gruppe</strong>':'die <strong>orange markierte Mehrfachbindung</strong>'}? ${fg?'Bei –CHO und –COOH ist der betreffende C-Atomplatz Teil der Hauptkette.':'Bei Mehrfachbindungen zählt die kleinere Nummer der beiden beteiligten C-Atome.'}</p><div class="counter">${escapeH(term)} · ${S.posIndex+1} von ${S.positions.length}</div><div class="selectline"><label for="posPick">Positionszahl:</label><select class="hselect" id="posPick"><option value="">Wählen …</option>${Array.from({length:S.path.length},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join('')}</select></div><button class="primary" id="checkPosition">Position prüfen →</button>`;
+  $('#checkPosition').onclick=()=>{let guess=+$('#posPick').value;if(!guess){hintFb('Wähle zuerst eine Positionszahl.');return}if(guess!==p.loc){hintFb(fg?'Das maßgebliche C-Atom der funktionellen Gruppe bestimmt die Positionszahl.':'Die Mehrfachbindung beginnt am kleineren der beiden nummerierten C-Atome.');return}S.posIndex++;if(S.posIndex===S.positions.length)nextStage();else{renderHelp();drawMol()}};
+ }else if(S.stage===5){
+  let inf=pathInfo(S.task,S.ordered),types=[['d','Doppelbindungen',inf.d.length],['t','Dreifachbindungen',inf.t.length]].filter(x=>x[2]>0);
+  if(!types.length){el.innerHTML='<h3>6 · Mehrfachbindungen</h3><p>Sind in der Hauptkette Doppel- oder Dreifachbindungen vorhanden?</p><div class="choicebar"><button class="choice" id="noMultiple">Nein, keine</button></div>';$('#noMultiple').onclick=nextStage;return}
+  el.innerHTML=`<h3>6 · Mehrfachbindungen zählen</h3><p>Welcher Vorsatz beschreibt die Anzahl <strong>gleicher</strong> Mehrfachbindungen? Bei einer einzelnen Bindung ist kein Zahlvorsatz nötig.</p>${types.map(x=>`<div class="selectline"><label for="cnt${x[0]}">${x[1]}:</label><select class="hselect" id="cnt${x[0]}"><option value="?">Wählen …</option><option value="">kein Vorsatz</option><option value="di">di</option><option value="tri">tri</option></select></div>`).join('')}<button class="primary" id="checkCounts">Prüfen →</button>`;
+  $('#checkCounts').onclick=()=>{for(let x of types){let v=$('#cnt'+x[0]).value;if(v==='?'){hintFb('Wähle für jede Bindungsart einen Zahlvorsatz.');return}if(v!==(MULT[x[2]]||'')){hintFb('Eine Bindung: kein Vorsatz; zwei: di-; drei: tri-.');return}}nextStage()};
+ }else if(S.stage===6){
+  let entry=S.ezEntries[S.ezIndex];if(!entry){el.innerHTML='<h3>7 · E/Z-Konfiguration</h3><p>Welche Aussage gilt für die dargestellten Doppelbindungen?</p><div class="choicebar"><button class="choice" id="noEz">Keine E/Z-Angabe erforderlich</button></div>';$('#noEz').onclick=nextStage;return}
+  el.innerHTML=`<h3>7 · E/Z-Konfiguration</h3><p>Beurteile die <strong>orange markierte Doppelbindung</strong>: Z = höher priorisierte Reste zusammen, E = gegenüberliegend. Eine endständige CH₂-Gruppe besitzt keine E/Z-Konfiguration.</p><div class="counter">Doppelbindung ${S.ezIndex+1} von ${S.ezEntries.length}</div><div class="choicebar"><button class="choice" data-ez="E">(E)</button><button class="choice" data-ez="Z">(Z)</button><button class="choice" data-ez="none">Keine Angabe</button></div>`;
+  el.querySelectorAll('[data-ez]').forEach(b=>b.onclick=()=>{let want=entry.config||'none';if(b.dataset.ez!==want){hintFb('Vergleiche die höher priorisierten Reste an beiden Doppelbindungs-C-Atomen. Bei CH₂= gibt es keine E/Z-Angabe.');return}S.ezIndex++;if(S.ezIndex>=S.ezEntries.length)nextStage();else{renderHelp();drawMol()}});
+ }else if(S.stage===7)renderBuilder();
+}
+function updateCount(){const e=$('#chainCount');if(e)e.textContent=`${S.selected.length} C-Atome ausgewählt`}
+function checkChain(){
+ let sel=S.selected,m=S.task,keys=pathEdges(sel);if(sel.length<3){hintFb('Wähle eine zusammenhängende Hauptkette.');return}
+ if(!sel.includes(m.fg.atom)){hintFb('Die Hauptkette muss das C-Atom mit der funktionellen Gruppe enthalten.');return}
+ if(m.edges.some(e=>e.order>1&&!keys.has(sig(e.a,e.b)))){hintFb('Mindestens eine Mehrfachbindung liegt noch außerhalb deiner Hauptkette.');return}
+ if(sel.length<S.best.path.length){hintFb('Suche eine noch längere Kette, die die funktionelle Gruppe weiterhin enthält.');return}
+ let info=pathInfo(m,sel),orientation=info||pathInfo(m,[...sel].reverse());
+ if(!orientation||sel.length!==S.best.path.length){hintFb('Prüfe, ob die Hauptkette zusammenhängend und unverzweigt verläuft.');return}
+ if(new Set(sel).size!==sel.length){hintFb('Ein C-Atom darf nur einmal zur Hauptkette gehören.');return}
+ if(compareInfo(orientation,S.best)>0){hintFb('Bei gleich langen Ketten sind funktionelle Gruppe und Mehrfachbindungen für die Auswahl entscheidend.');return}
+ S.path=[...sel];S.branches=branchComponents(m,sel);S.branchIndex=0;nextStage();
+}
+function buildSuffixOptions(correct,info){
+ let len=info.path.length,wrong=[];
+ wrong.push(correct.replace(/-(\d+)-(ol|on)/g,(_,n,s)=>'-'+Math.max(1,Math.min(len,+n+1))+'-'+s));
+ wrong.push(correct.replace(/-(\d+)-(ol|on)/g,(_,n,s)=>'-'+Math.max(1,+n-1)+'-'+s));
+ if(correct.includes('säure'))wrong.push(correct.replace('säure','ol'),correct.replace('säure','al'));
+ else if(correct.endsWith('al'))wrong.push(correct.replace(/al$/,'on'),correct.replace(/al$/,'säure'));
+ else if(correct.endsWith('ol'))wrong.push(correct.replace(/ol$/,'on'),correct.replace(/ol$/,'säure'));
+ else wrong.push(correct.replace(/on$/,'ol'),correct.replace(/on$/,'al'));
+ if(info.d.length||info.t.length){wrong.push(correct.replace(/-(\d+)-(en|in)/,(_,n,s)=>'-'+Math.min(len-1,+n+1)+'-'+s));wrong.push(correct.replace(/dien/,'en').replace(/diin/,'in'))}
+ if(!info.d.length&&!info.t.length)wrong.push(correct.replace('an','en'));
+ return shuffle([correct,...shuffle([...new Set(wrong.filter(v=>v!==correct))]).slice(0,4)]);
+}
+function renderBuilder(){
+ const inf=pathInfo(S.task,S.ordered),el=$('#helpcontent');if(!S.builderOrder.length)S.builderOrder=[...inf.grouped].reverse();
+ let options=S.builderOptions||(S.builderOptions=buildSuffixOptions(nameSuffix(inf,S.task.fg.type),inf));
+ el.innerHTML=`<h3>8 · Namen zusammensetzen</h3><p>Setze den Namen aus <strong>Stamm, Seitenketten und Endung</strong> zusammen. Die Endung beschreibt die funktionelle Gruppe und gegebenenfalls die Mehrfachbindungen.</p><div class="selectline"><label for="buildRoot">Stammname:</label><select id="buildRoot" class="hselect"><option value="">Wählen …</option>${shuffle(Array.from(new Set([inf.path.length,Math.max(3,inf.path.length-1),Math.min(10,inf.path.length+1)]))).map(n=>`<option value="${n}">${ROOT[n]}</option>`).join('')}</select></div><div class="selectline"><label for="buildSuffix">Endung:</label><select id="buildSuffix" class="hselect"><option value="">Wählen …</option>${options.map(x=>`<option value="${escapeH(x)}">${escapeH(x)}</option>`).join('')}</select></div><div id="buildRows"></div><div class="preview"><strong id="buildPreview">…</strong></div><button class="primary" id="checkBuilder">Namen übernehmen →</button>`;
+ $('#buildRoot').value=S.builderRoot;$('#buildSuffix').value=S.builderSuffix;$('#buildRoot').onchange=e=>{S.builderRoot=e.target.value;buildPreview()};$('#buildSuffix').onchange=e=>{S.builderSuffix=e.target.value;buildPreview()};$('#checkBuilder').onclick=checkBuilder;drawBuilderOrder();buildPreview();
+}
+function drawBuilderOrder(){let el=$('#buildRows');if(!el)return;
+ el.innerHTML=S.builderOrder.length?'<p class="tinyhint">Seitenketten alphabetisch ordnen (di-/tri- nicht mitzählen):</p>'+S.builderOrder.map((g,i)=>`<div class="buildline"><span class="groupname">${g.locs.join(',')}-${cap(g.prefix+g.name)}</span><button class="move" data-up="${i}" ${i===0?'disabled':''}>↑</button><button class="move" data-down="${i}" ${i===S.builderOrder.length-1?'disabled':''}>↓</button></div>`).join(''):'<p class="tinyhint">Keine Seitenketten.</p>';
+ el.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{let i=+b.dataset.up;[S.builderOrder[i-1],S.builderOrder[i]]=[S.builderOrder[i],S.builderOrder[i-1]];drawBuilderOrder();buildPreview()});
+ el.querySelectorAll('[data-down]').forEach(b=>b.onclick=()=>{let i=+b.dataset.down;[S.builderOrder[i+1],S.builderOrder[i]]=[S.builderOrder[i],S.builderOrder[i+1]];drawBuilderOrder();buildPreview()});
+}
+function composedName(){let inf=pathInfo(S.task,S.ordered),st=nameParts(S.task,inf).stereo;
+ let pre=S.builderOrder.map((g,i)=>g.locs.join(',')+'-'+(i===0?cap(g.prefix+g.name):g.prefix+g.name)).join('-');
+ let stem=S.builderRoot?ROOT[+S.builderRoot]:'';
+ return st+pre+(pre?stem.toLowerCase():stem)+S.builderSuffix;
+}
+function buildPreview(){const e=$('#buildPreview');if(e)e.textContent=composedName()||'…'}
+function checkBuilder(){if(!S.builderRoot||!S.builderSuffix){hintFb('Wähle zunächst Stamm und Endung.');return}
+ let txt=composedName(),real=S.task.name,inf=pathInfo(S.task,S.ordered);
+ if(norm(txt)!==norm(real)){
+  if(+S.builderRoot!==inf.path.length){hintFb('Die Zahl der C-Atome in der Hauptkette bestimmt den Stammnamen.');return}
+  if(S.builderSuffix!==nameSuffix(inf,S.task.fg.type)){hintFb('Überprüfe die Endung der funktionellen Gruppe sowie Positionszahlen und Mehrfachbindungen.');return}
+  hintFb('Achte auf die alphabetische Reihenfolge unterschiedlicher Seitenketten.');return;
+ }
+ $('#answer').value=txt;hintFb('Dein zusammengesetzter Name steht jetzt im Antwortfeld. Überprüfe ihn dort!');$('#answer').focus();
+}
+function correctCapital(input){let t=String(input).trim(),desc=t.match(/^\(([^)]*)\)-/);if(desc&&/\b[ez]\b|\d+[ez]/.test(desc[1]))return false;
+ let str=t.replace(stereoRx,'').replace(/^[\d,\s\-]*/,'');let m=str.match(/[A-Za-zÄÖÜäöü]/);return Boolean(m&&m[0]===m[0].toUpperCase());
+}
+function wrongFeedback(input){
+ let m=S.task,w=norm(input),correct=m.name,c=norm(correct),base=norm(input.replace(stereoRx,'')),baseCorrect=norm(correct.replace(stereoRx,''));
+ if(!w)return ['Name fehlt','Gib einen Molekülnamen ein oder nutze die schrittweise Hilfe.'];
+ if(w===c&&!correctCapital(input))return ['Großschreibung','Der erste Buchstabe des Molekülnamens muss großgeschrieben sein. E und Z in Konfigurationsangaben ebenfalls.'];
+ if(bare(input)===bare(correct))return ['Bindestriche und Kommata','Zwischen Positionszahlen stehen Kommata. Zahl und Wort werden durch Bindestriche getrennt; die Endung muss korrekt verbunden sein.'];
+ if(base===baseCorrect&&w!==c){let got=stereoRx.exec(input)?.[0]||'',want=stereoRx.exec(correct)?.[0]||'';
+  if(want&&!got)return ['E/Z-Angabe fehlt','Eine innere Doppelbindung kann E/Z-Konfiguration besitzen. Bestimme, ob die maßgeblichen Reste auf derselben oder auf gegenüberliegenden Seiten liegen.'];
+  if(!want&&got)return ['E/Z nicht erforderlich','Bei einer endständigen Doppelbindung mit zwei gleichen Resten ist keine E/Z-Angabe möglich.'];
+  return ['E/Z prüfen','Vergleiche die höher priorisierten Reste an beiden C-Atomen der Doppelbindung. Prüfe bei mehreren Doppelbindungen auch die zugehörigen Positionszahlen.'];
+ }
+ let reversed=pathInfo(m,[...S.best.path].reverse());if(reversed&&norm(nameParts(m,reversed).name)===w)return ['Falsche Nummerierungsrichtung','Die funktionelle Gruppe hat Vorrang vor Doppel-/Dreifachbindungen und Seitenketten.'];
+ let required={alcohol:'ol',aldehyde:'al',ketone:'on',acid:'säure'}[m.fg.type];
+ if(!w.endsWith(required))return ['Funktionelle Gruppe / Endung','Entscheidend ist die funktionelle Gruppe: Alkohol (–ol), Aldehyd (–al), Keton (–on) oder Carbonsäure (–säure). Eine –COOH-Gruppe ist eine Einheit.'];
+ let real=pathInfo(m,S.best.path);
+ let roots=ROOT.slice(3).map(x=>x.toLowerCase()).sort((a,b)=>b.length-a.length);
+ let detected=roots.filter(x=>w.includes(x));if(detected.length&&!detected.includes(ROOT[real.path.length].toLowerCase()))return ['Hauptkette','Die Hauptkette muss möglichst lang sein und das C-Atom der funktionellen Gruppe sowie die Mehrfachbindungen enthalten.'];
+ if(m.fg.type==='alcohol'||m.fg.type==='ketone'){
+  if(!w.includes('-'+real.fgLoc+'-'+required))return ['Position der funktionellen Gruppe','Die –OH-Gruppe beziehungsweise die Ketogruppe erhält bei der Nummerierung die kleinstmögliche Positionszahl. Gib diese Zahl vor –ol bzw. –on an.'];
+ }
+ if(real.d.length||real.t.length){
+  if(!real.d.every(x=>w.includes('-'+x+'-')||w.includes(','+x+'-')||w.includes(','+x+','))||!real.t.every(x=>w.includes('-'+x+'-')||w.includes(','+x+'-')||w.includes(','+x+',')))return ['Position der Mehrfachbindungen','Gib die kleinere C-Atomnummer jeder Doppel- oder Dreifachbindung an. Die funktionelle Gruppe hat bei der Nummerierung Vorrang.'];
+  if(real.d.length>1&&!w.includes('dien')||real.t.length>1&&!w.includes('diin'))return ['Zahlvorsatz','Mehrere gleichartige Mehrfachbindungen brauchen di- oder tri-; bei dien/diin bleibt das „a“ des Stammnamens erhalten.'];
+ }
+ if(real.grouped.length>1){let order=real.grouped.map(g=>w.indexOf(g.name));if(order.every(x=>x>=0)&&order.some((x,i)=>i>0&&x<order[i-1]))return ['Alphabetische Reihenfolge','Verschiedene Seitenketten alphabetisch sortieren; di- und tri- werden nicht mitgezählt.']}
+ if(real.grouped.some(g=>g.locs.length>1)&&!/(?:di|tri)(?:methyl|ethyl)/.test(w))return ['Gleiche Seitenketten','Mehrere gleiche Seitenketten benötigen die passenden di-/tri-Vorsätze und sämtliche Positionszahlen.'];
+ if(real.grouped.length&&!real.grouped.every(g=>w.includes(g.name)))return ['Seitenketten','Kontrolliere Anzahl, Art und Positionszahlen der Methyl- bzw. Ethylgruppen.'];
+ return ['Name noch einmal prüfen','Prüfe nacheinander funktionelle Gruppe, Hauptkette, Seitenketten, Nummerierungsrichtung, Mehrfachbindungen und gegebenenfalls E/Z.'];
+}
+function verify(e){if(e)e.preventDefault();if(S.solved)return;let val=$('#answer').value.trim(),target=S.task.name;
+ if(norm(val)===norm(target)&&correctCapital(val)){
+  S.solved=true;S.score++;$('#typeTag').textContent=S.task.kind;$('#feedback').className='feedback show good';$('#feedback').innerHTML='<strong>Richtig!</strong> '+escapeH(target);
+  $('#answer').disabled=true;$('#verify').disabled=true;$('#afterCorrect').hidden=false;$('#next').textContent=S.score===20?'Neue Runde →':'Nächstes Molekül →';
+  $('#scoreText').textContent=`${S.score} / 20`;$('#liquid').style.height=(S.score*5)+'%';renderSegments();if(S.hints)renderHelp();drawMol();
+  if(S.score===20){$('#tube').classList.add('celebrate');fireworks();$('#complete').classList.add('show')}
+ }else{let [heading,message]=wrongFeedback(val);$('#feedback').className='feedback show bad';$('#feedback').innerHTML='<strong>'+escapeH(heading)+'</strong> '+escapeH(message)}
+}
+function renderSegments(){$('#segbar').innerHTML=Array.from({length:20},(_,i)=>`<span class="${i<S.score?'full':''}"></span>`).join('')}
+function loadTask(){
+ S.task=S.tasks[S.index];S.best=S.task.best;S.coords=null;S.solved=false;S.hints=false;S.stage=0;S.groupDone=false;S.selected=[];S.path=null;S.branches=[];S.branchIndex=0;S.ordered=[];S.positions=[];S.posIndex=0;S.ezEntries=[];S.ezIndex=0;S.builderRoot='';S.builderSuffix='';S.builderOrder=[];S.builderOptions=null;
+ $('#taskNo').textContent=`AUFGABE ${S.index+1} / 20`;$('#typeTag').textContent='ORGANIK';$('#answer').value='';$('#answer').disabled=false;$('#verify').disabled=false;$('#afterCorrect').hidden=true;$('#feedback').className='feedback';$('#feedback').textContent='';$('#hintbody').classList.remove('open');$('#helpToggle').textContent='Hilfe öffnen';$('#helpToggle').setAttribute('aria-expanded','false');$('#helpcontent').innerHTML='';drawMol();
+}
+function newRound(level=S.level){S.level=level;S.tasks=generatePool(level);S.index=0;S.score=0;$('#tube').classList.remove('celebrate');$('#liquid').style.height='0%';$('#complete').classList.remove('show');$('#scoreText').textContent='0 / 20';renderSegments();document.querySelectorAll('[data-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.level===level)));loadTask()}
+function nextTask(){if(!S.solved)return;if(S.score>=20){newRound();return}S.index++;loadTask()}
+function fireworks(){let canvas=$('#fx'),ctx=canvas.getContext('2d');if(!ctx)return;let w=innerWidth,h=innerHeight,dpr=Math.min(devicePixelRatio||1,2);canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ let parts=[],start=performance.now(),last=-1,colors=['#10bfc6','#f8c34c','#f278ad','#9070db','#5fd69b','#4fa7f0'];let burst=(x,y)=>{for(let i=0;i<100;i++){let a=Math.random()*Math.PI*2,v=1+Math.random()*6;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:45+Math.random()*45,age:0,c:colors[i%colors.length]})}};
+ function frame(t){let sec=(t-start)/1000;ctx.clearRect(0,0,w,h);if(last<0&&sec>.12){burst(w*.45,h*.33);last=0}if(last===0&&sec>.65){burst(w*.25,h*.35);last=1}if(last===1&&sec>1.1){burst(w*.73,h*.3);last=2}for(let p of parts){p.x+=p.vx;p.y+=p.vy;p.vy+=.07;p.age++;if(p.age>p.life)continue;ctx.globalAlpha=1-p.age/p.life;ctx.fillStyle=p.c;ctx.fillRect(p.x,p.y,3.5,4.5)}ctx.globalAlpha=1;parts=parts.filter(p=>p.age<p.life);if(sec<3.5)requestAnimationFrame(frame)}requestAnimationFrame(frame)
+}
+$('#answerForm').addEventListener('submit',verify);$('#next').onclick=nextTask;$('#restart').onclick=()=>newRound();$('#playAgain').onclick=()=>newRound();$('#helpToggle').onclick=toggleHelp;document.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>newRound(b.dataset.level));
+newRound();
+// Regressionstests können die Chemie- und Aufgabenlogik unabhängig vom Layout aufrufen.
+window.FunktionelleGruppenLabTest={getState:()=>S,makeMol,materialize,enumerate,pathInfo,compareInfo,nameParts,nameSuffix,generatePool,calcCoords,groupCoords,wrongFeedback,correctCapital,loadTask,newRound,verify,drawMol};
+
+</script></body></html>
